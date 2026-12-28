@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy Citation settings</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+<h1>Copy Citation settings</h1>
+<p class="hint">Changes are saved as you make them. <span id="saved" role="status"></span></p>
+
+<section>
+  <h2>Copying</h2>
+  <div class="field"><label for="format">Format</label><select id="format" data-setting="format"></select>
+    <p class="hint">Used by the popup, the right-click menu and the keyboard shortcut.</p></div>
+  <div class="field"><strong class="label">Keyboard shortcuts</strong><p id="shortcuts"></p>
+    <p class="hint" id="shortcut-help"></p></div>
+</section>
+
+<section>
+  <h2>Citation details</h2>
+  <div class="field"><label for="dateBasis">When print and online dates differ, use</label>
+    <select id="dateBasis" data-setting="dateBasis"><option value="print">The print date, which matches the volume</option><option value="online">The online date</option></select></div>
+  <div class="field"><label for="journal">Journal names in BibTeX</label>
+    <select id="journal" data-setting="journal"><option value="full">Full name</option><option value="short">Short name, when the publisher gives one</option></select></div>
+  <label class="check"><input type="checkbox" data-setting="includeUrl"> Add the web address to BibTeX even when there is a DOI</label>
+  <label class="check"><input type="checkbox" data-setting="includeAbstract"> Include the abstract</label>
+  <label class="check"><input type="checkbox" data-setting="includeKeywords"> Include keywords</label>
+  <label class="check"><input type="checkbox" data-setting="risFullDate"> Put the full date in RIS files, not only the year</label>
+</section>
+
+<section>
+  <h2>BibTeX</h2>
+  <div class="field"><label for="keyPattern">Citation key</label><input id="keyPattern" data-setting="keyPattern" type="text" spellcheck="false">
+    <p class="hint">Example: <code id="key-preview"></code>. You can use <code>{author}</code> <code>{Author}</code> <code>{authors}</code> <code>{year}</code> <code>{yy}</code> <code>{word}</code> <code>{Word}</code> <code>{words}</code> <code>{journal}</code> <code>{page}</code>.</p></div>
+  <div class="field"><label for="protect">Capital letters in titles</label>
+    <select id="protect" data-setting="protect"><option value="smart">Protect names and acronyms</option><option value="all">Protect the whole title</option><option value="none">Do not protect</option></select></div>
+  <div class="field"><label for="ascii">Accents and symbols</label>
+    <select id="ascii" data-setting="ascii"><option value="auto">LaTeX commands in BibTeX, plain characters in BibLaTeX</option><option value="on">Always LaTeX commands</option><option value="off">Always plain characters</option></select></div>
+</section>
+
+<section>
+  <h2>My formats</h2>
+  <p>Write your own format when the built-in ones don’t fit. It appears in every format menu.</p>
+  <ul id="templates"></ul>
+  <div class="row"><button id="new-template">New format</button><span class="hint">or start from</span><span id="presets" class="row"></span></div>
+  <form id="editor" hidden>
+    <div class="field"><label for="t-name">Name</label><input id="t-name" type="text" required maxlength="60"></div>
+    <div class="field"><label for="t-body">Format</label><textarea id="t-body" rows="6" spellcheck="false" required></textarea></div>
+    <div class="field"><strong class="label">Preview</strong><div id="t-preview" class="output" role="status"></div></div>
+    <div class="row"><button class="primary">Save format</button><button type="button" id="t-cancel">Cancel</button></div>
+    <details><summary>How formats work</summary>
+      <p>Text prints as you type it. <code>{field}</code> prints a detail, and <code>|</code> changes it: <code>{title|italic}</code>.</p>
+      <p>Put optional parts in square brackets. <code>[, vol. {volume}]</code> disappears when there is no volume. To print a bracket, write <code>\[</code> or <code>\{</code>. A line break is <code>\n</code>.</p>
+      <p>Names take extra options: <code>{authors|name:Last, F.|max:3|and:and|etal: et al.}</code></p>
+      <dl><dt>Name styles</dt><dd id="help-names"></dd><dt>Changes</dt><dd id="help-filters"></dd><dt>Fields</dt><dd id="help-fields"></dd></dl>
+    </details>
+  </form>
+</section>
+
+<section>
+  <h2>Privacy</h2>
+  <p>Copy Citation reads a page only when you ask for its citation. It then sends the work’s identifier, or the title you typed, to Crossref, DataCite, PubMed or Open Library. Nothing else leaves your browser: no accounts, no tracking. Your list and settings stay on this computer.</p>
+</section>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>

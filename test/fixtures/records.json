@@ -1,0 +1,1393 @@
+{
+ "lancet": {
+  "publisher": "Elsevier BV",
+  "issue": "9103",
+  "short-container-title": [
+   "The Lancet"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1016/s0140-6736(97)11096-0",
+  "type": "journal-article",
+  "page": "637-641",
+  "source": "Crossref",
+  "title": [
+   "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+  ],
+  "prefix": "10.1016",
+  "volume": "351",
+  "author": [
+   {
+    "given": "AJ",
+    "family": "Wakefield",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "SH",
+    "family": "Murch",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A",
+    "family": "Anthony",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "updated-by": [
+   {
+    "DOI": "10.1016/s0140-6736(04)15715-2",
+    "type": "correction",
+    "label": "Correction",
+    "source": "retraction-watch",
+    "updated": {
+     "date-parts": [
+      [
+       2004,
+       3,
+       6
+      ]
+     ],
+     "date-time": "2004-03-06T00:00:00Z",
+     "timestamp": 1078531200000
+    },
+    "record-id": "17269"
+   },
+   {
+    "DOI": "10.1016/s0140-6736(10)60175-4",
+    "type": "retraction",
+    "label": "Retraction",
+    "source": "retraction-watch",
+    "updated": {
+     "date-parts": [
+      [
+       2010,
+       2,
+       6
+      ]
+     ],
+     "date-time": "2010-02-06T00:00:00Z",
+     "timestamp": 1265414400000
+    },
+    "record-id": "4036"
+   }
+  ],
+  "container-title": [
+   "The Lancet"
+  ],
+  "original-title": [],
+  "language": "en",
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  },
+  "journal-issue": {
+   "issue": "9103",
+   "published-print": {
+    "date-parts": [
+     [
+      1998,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0140673697110960"
+  ],
+  "URL": "https://doi.org/10.1016/s0140-6736(97)11096-0",
+  "relation": {},
+  "ISSN": [
+   "0140-6736"
+  ],
+  "issn-type": [
+   {
+    "value": "0140-6736",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  }
+ },
+ "resnet": {
+  "publisher": "IEEE",
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1109/cvpr.2016.90",
+  "type": "proceedings-article",
+  "page": "770-778",
+  "source": "Crossref",
+  "title": [
+   "Deep Residual Learning for Image Recognition"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Kaiming",
+    "family": "He",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiangyu",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaoqing",
+    "family": "Ren",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "event": {
+   "name": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "location": "Las Vegas, NV, USA",
+   "start": {
+    "date-parts": [
+     [
+      2016,
+      6,
+      27
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2016,
+      6,
+      30
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "original-title": [],
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  },
+  "URL": "https://doi.org/10.1109/cvpr.2016.90",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     6
+    ]
+   ]
+  }
+ },
+ "plos": {
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "10",
+  "short-container-title": [
+   "PLoS ONE"
+  ],
+  "DOI": "10.1371/journal.pone.0185809",
+  "type": "journal-article",
+  "page": "e0185809",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "title": [
+   "More than 75 percent decline over 27 years in total flying insect biomass in protected areas"
+  ],
+  "prefix": "10.1371",
+  "volume": "12",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4630-0522",
+    "authenticated-orcid": true,
+    "given": "Caspar A.",
+    "family": "Hallmann",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Sorg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eelke",
+    "family": "Jongejans",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "340",
+  "published-online": {
+   "date-parts": [
+    [
+     2017,
+     10,
+     18
+    ]
+   ]
+  },
+  "container-title": [
+   "PLOS ONE"
+  ],
+  "original-title": [],
+  "language": "en",
+  "subtitle": [],
+  "editor": [
+   {
+    "given": "Eric Gordon",
+    "family": "Lamb",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "editor"
+     }
+    ]
+   }
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     10,
+     18
+    ]
+   ]
+  },
+  "journal-issue": {
+   "issue": "10",
+   "published-online": {
+    "date-parts": [
+     [
+      2017,
+      10,
+      18
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1371/journal.pone.0185809",
+  "relation": {
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.732005636.793540388",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.732005636.793538384",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.732005636.793540585",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.732005636.793540949",
+     "asserted-by": "object"
+    }
+   ],
+   "has-part": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.g001",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.g002",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.g003",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.g004",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.g005",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.t001",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.t002",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.t003",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.t004",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s001",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s002",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s003",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s004",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s005",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s006",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s007",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s008",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s009",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s010",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s011",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s012",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1371/journal.pone.0185809.s013",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "ISSN": [
+   "1932-6203"
+  ],
+  "issn-type": [
+   {
+    "value": "1932-6203",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     10,
+     18
+    ]
+   ]
+  }
+ },
+ "unet": {
+  "publisher-location": "Cham",
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+   {
+    "value": "9783319245737",
+    "type": "print"
+   },
+   {
+    "value": "9783319245744",
+    "type": "electronic"
+   }
+  ],
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-319-24574-4_28",
+  "type": "book-chapter",
+  "page": "234-241",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "title": [
+   "U-Net: Convolutional Networks for Biomedical Image Segmentation"
+  ],
+  "prefix": "10.1007",
+  "author": [
+   {
+    "given": "Olaf",
+    "family": "Ronneberger",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philipp",
+    "family": "Fischer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Brox",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     11,
+     18
+    ]
+   ]
+  },
+  "container-title": [
+   "Lecture Notes in Computer Science",
+   "Medical Image Computing and Computer-Assisted Intervention – MICCAI 2015"
+  ],
+  "original-title": [],
+  "language": "en",
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "ISBN": [
+   "9783319245737",
+   "9783319245744"
+  ],
+  "URL": "https://doi.org/10.1007/978-3-319-24574-4_28",
+  "relation": {
+   "is-referenced-by": [
+    {
+     "id-type": "doi",
+     "id": "10.1007/s12530-026-09825-x",
+     "asserted-by": "object"
+    }
+   ],
+   "is-part-of": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1007/978-3-319-24574-4",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "0302-9743",
+   "1611-3349"
+  ],
+  "issn-type": [
+   {
+    "value": "0302-9743",
+    "type": "print"
+   },
+   {
+    "value": "1611-3349",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  }
+ },
+ "biorxiv": {
+  "institution": [
+   {
+    "name": "bioRxiv"
+   }
+  ],
+  "posted": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     22
+    ]
+   ]
+  },
+  "group-title": "Systems Biology",
+  "publisher": "openRxiv",
+  "short-container-title": [],
+  "accepted": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     27
+    ]
+   ]
+  },
+  "abstract": "<jats:title>ABSTRACT</jats:title>\n                <jats:p>\n                  An outbreak of the novel coronavirus SARS-CoV-2, the causative agent of COVID-19 respiratory disease, has infected over 290,000 people since the end of 2019, killed over 12,000, and caused worldwide social and economic disruption\n                  <jats:sup>1,2</jats:sup>\n                  . There are currently no antiviral drugs with proven efficacy nor are there vaccines for its prevention. Unfortunately, the scientific community has little knowledge of the molecular details of SARS-CoV-2 infection. To illuminate this, we cloned, tagged and expressed 26 of the 29 viral proteins in human cells and identified the human proteins physically associated with each using affinity-purification mass spectrometry (AP-MS), which identified 332 high confidence SARS-CoV-2-human protein-protein interactions (PPIs). Among these, we identify 67 druggable human proteins or host factors targeted by 69 existing FDA-approved drugs, drugs in clinical trials and/or preclinical compounds, that we are currently evaluating for efficacy in live SARS-CoV-2 infection assays. The identification of host dependency factors mediating virus infection may provide key insights into effective molecular targets for developing broadly acting antiviral therapeutics against SARS-CoV-2 and other deadly coronavirus strains.\n                </jats:p>",
+  "DOI": "10.1101/2020.03.22.002386",
+  "type": "posted-content",
+  "source": "Crossref",
+  "title": [
+   "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing"
+  ],
+  "prefix": "10.64898",
+  "author": [
+   {
+    "given": "David E.",
+    "family": "Gordon",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7806-9874",
+    "authenticated-orcid": false,
+    "given": "Gwendolyn M.",
+    "family": "Jang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9526-1427",
+    "authenticated-orcid": false,
+    "given": "Mehdi",
+    "family": "Bouhaddou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "54368",
+  "container-title": [],
+  "original-title": [],
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     22
+    ]
+   ]
+  },
+  "URL": "https://doi.org/10.1101/2020.03.22.002386",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     3,
+     22
+    ]
+   ]
+  },
+  "subtype": "preprint"
+ },
+ "arxiv": {
+  "doi": "10.48550/arxiv.1706.03762",
+  "titles": [
+   {
+    "title": "Attention Is All You Need"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Vaswani, Ashish",
+    "nameType": "Personal",
+    "givenName": "Ashish",
+    "familyName": "Vaswani",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Shazeer, Noam",
+    "nameType": "Personal",
+    "givenName": "Noam",
+    "familyName": "Shazeer",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Parmar, Niki",
+    "nameType": "Personal",
+    "givenName": "Niki",
+    "familyName": "Parmar",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "publisher": "arXiv",
+  "publicationYear": 2017,
+  "dates": [
+   {
+    "date": "2017-06-12T17:57:34Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-06-13T00:13:31Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-06-19T16:49:45Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-06-20T00:14:05Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-06-20T05:20:02Z",
+    "dateType": "Submitted",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2017-06-21T00:04:53Z",
+    "dateType": "Updated",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2017-06-30T17:29:30Z",
+    "dateType": "Submitted",
+    "dateInformation": "v4"
+   },
+   {
+    "date": "2017-07-03T00:08:10Z",
+    "dateType": "Updated",
+    "dateInformation": "v4"
+   },
+   {
+    "date": "2017-12-06T03:30:32Z",
+    "dateType": "Submitted",
+    "dateInformation": "v5"
+   },
+   {
+    "date": "2017-12-07T01:03:11Z",
+    "dateType": "Updated",
+    "dateInformation": "v5"
+   },
+   {
+    "date": "2023-07-24T00:48:54Z",
+    "dateType": "Submitted",
+    "dateInformation": "v6"
+   },
+   {
+    "date": "2023-07-25T00:34:06Z",
+    "dateType": "Updated",
+    "dateInformation": "v6"
+   },
+   {
+    "date": "2023-08-02T00:41:18Z",
+    "dateType": "Submitted",
+    "dateInformation": "v7"
+   },
+   {
+    "date": "2023-08-03T00:07:25Z",
+    "dateType": "Updated",
+    "dateInformation": "v7"
+   },
+   {
+    "date": "2017-06",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017",
+    "dateType": "Issued"
+   }
+  ],
+  "types": {
+   "ris": "GEN",
+   "bibtex": "misc",
+   "citeproc": "article",
+   "schemaOrg": "CreativeWork",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Preprint"
+  },
+  "version": "7",
+  "container": {},
+  "relatedIdentifiers": [],
+  "language": null
+ },
+ "pandas": {
+  "doi": "10.5281/zenodo.3509134",
+  "titles": [
+   {
+    "title": "pandas-dev/pandas: Pandas"
+   }
+  ],
+  "creators": [
+   {
+    "name": "The pandas development team",
+    "nameType": "Personal",
+    "familyName": "The pandas development team",
+    "nameIdentifiers": [],
+    "affiliation": []
+   }
+  ],
+  "publisher": "Zenodo",
+  "publicationYear": 2026,
+  "dates": [
+   {
+    "date": "2026-11-30",
+    "dateType": "Issued"
+   }
+  ],
+  "types": {
+   "ris": "COMP",
+   "bibtex": "misc",
+   "citeproc": "article",
+   "schemaOrg": "SoftwareSourceCode",
+   "resourceType": "",
+   "resourceTypeGeneral": "Software"
+  },
+  "version": "v3.1.2",
+  "container": {},
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsSupplementTo",
+    "relatedIdentifier": "https://github.com/pandas-dev/pandas/tree/v3.1.2",
+    "resourceTypeGeneral": "Software",
+    "relatedIdentifierType": "URL"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7549438",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5824773",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.21500199",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7037953",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7658911",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.13819579",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7223478",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5136416",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10957263",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5203279",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4161697",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4067057",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7979740",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7741580",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.19340003",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3644238",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.21003741",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7093122",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.18675244",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.17992932",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3964380",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3862857",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.8364959",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.6408044",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4572994",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3630805",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4452601",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.15597513",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3524604",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.18250052",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.17806077",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5774815",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4309786",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.16918803",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7857418",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10045529",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.8092754",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.20127038",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7344967",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7018966",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.8239932",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4019559",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3993412",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3715232",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.18328522",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.15831829",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5574486",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.23065223",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3509135",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3603473",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10426137",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.22820507",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4681666",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10697587",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4524629",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5013202",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.6053272",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3708035",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10537285",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4940217",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3898987",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4311557",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5060318",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.17229934",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.6702671",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.3950442",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5893288",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.7794821",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10107975",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.4394318",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.5501881",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.8301632",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.10304236",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.23565656",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.24692789",
+    "relatedIdentifierType": "DOI"
+   },
+   {
+    "relationType": "HasVersion",
+    "relatedIdentifier": "10.5281/zenodo.23955360",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "language": null
+ },
+ "pubmed": {
+  "uid": "33283989",
+  "pubdate": "2021 Jan 21",
+  "epubdate": "2020 Dec 5",
+  "source": "N Engl J Med",
+  "title": "CRISPR-Cas9 Gene Editing for Sickle Cell Disease and β-Thalassemia.",
+  "volume": "384",
+  "issue": "3",
+  "pages": "252-260",
+  "issn": "0028-4793",
+  "essn": "1533-4406",
+  "pubtype": [
+   "Clinical Trial",
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "articleids": [
+   {
+    "idtype": "pubmed",
+    "idtypen": 1,
+    "value": "33283989"
+   },
+   {
+    "idtype": "doi",
+    "idtypen": 3,
+    "value": "10.1056/NEJMoa2031054"
+   }
+  ],
+  "fulljournalname": "The New England journal of medicine",
+  "authors": [
+   {
+    "name": "Frangoul H",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Altshuler D",
+    "authtype": "Author",
+    "clusterid": ""
+   },
+   {
+    "name": "Cappellini MD",
+    "authtype": "Author",
+    "clusterid": ""
+   }
+  ]
+ },
+ "book": {
+  "title": "Deep Learning",
+  "authors": [
+   {
+    "url": "http://openlibrary.org/authors/OL7402121A/Ian_Goodfellow",
+    "name": "Ian Goodfellow"
+   },
+   {
+    "url": "http://openlibrary.org/authors/OL3781605A/Yoshua_Bengio",
+    "name": "Yoshua Bengio"
+   },
+   {
+    "url": "http://openlibrary.org/authors/OL7402122A/Aaron_Courville",
+    "name": "Aaron Courville"
+   },
+   {
+    "url": "http://openlibrary.org/authors/OL8063937A/Francis_Bach",
+    "name": "Francis Bach"
+   }
+  ],
+  "publish_date": "3 January 2017",
+  "publishers": [
+   {
+    "name": "MIT Press"
+   }
+  ],
+  "url": "http://openlibrary.org/books/OL26455783M/Deep_Learning"
+ }
+}

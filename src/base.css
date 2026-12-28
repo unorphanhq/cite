@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light dark;
+  --ground: #fbfcfa; --sheet: #ffffff; --sunken: #f1f4ef; --ink: #16211c; --muted: #55625b; --line: #d6ddd5;
+  --accent: #1d6b4f; --accent-ink: #ffffff; --accent-soft: #e2efe7;
+  --warn: #7a4a00; --warn-soft: #fbeed8; --danger: #9b1c15; --danger-soft: #fbe6e3;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #141a17; --sheet: #1b2320; --sunken: #101512; --ink: #e8eee9; --muted: #a3b1a9; --line: #33403a;
+    --accent: #7cc9a5; --accent-ink: #0d1a14; --accent-soft: #213a2f;
+    --warn: #f0c27c; --warn-soft: #3a2c14; --danger: #ffb0a8; --danger-soft: #43201d;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 14px/1.45 system-ui, sans-serif; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { min-height: 32px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); cursor: pointer; }
+button:hover { border-color: var(--muted); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+button.primary:hover { filter: brightness(1.08); }
+button.quiet { border-color: transparent; background: none; color: var(--muted); padding-inline: 8px; }
+button.quiet:hover { color: var(--ink); background: var(--sunken); }
+button:disabled { opacity: .55; cursor: default; }
+select, input:not([type=checkbox], [type=radio]), textarea { width: 100%; min-height: 32px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--sheet); }
+textarea { resize: vertical; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+.hint { color: var(--muted); font-size: 13px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.notice { padding: 8px 10px; border-radius: 6px; background: var(--sunken); font-size: 13px; }
+.notice.warn { background: var(--warn-soft); color: var(--warn); }
+.notice.danger { background: var(--danger-soft); color: var(--danger); font-weight: 600; }
+.notice button { min-height: 26px; padding: 2px 8px; margin-top: 6px; display: block; color: var(--ink); }
+.output { margin: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--sunken); white-space: pre-wrap; overflow-wrap: anywhere; }
+.output.code { font: 12px/1.5 var(--mono); }
+sub, sup { line-height: 0; }

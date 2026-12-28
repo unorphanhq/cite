@@ -1,0 +1,1640 @@
+{
+ "arxiv": {
+  "url": "https://arxiv.org/abs/1706.03762",
+  "canonical": "https://arxiv.org/abs/1706.03762",
+  "title": "[1706.03762] Attention Is All You Need",
+  "heading": "Computer Science > Computation and Language",
+  "lang": "en",
+  "metas": [
+   [
+    "og:site_name",
+    "arXiv.org"
+   ],
+   [
+    "og:title",
+    "Attention Is All You Need"
+   ],
+   [
+    "og:url",
+    "https://arxiv.org/abs/1706.03762v7"
+   ],
+   [
+    "twitter:title",
+    "Attention Is All You Need"
+   ],
+   [
+    "citation_title",
+    "Attention Is All You Need"
+   ],
+   [
+    "citation_author",
+    "Vaswani, Ashish"
+   ],
+   [
+    "citation_author",
+    "Shazeer, Noam"
+   ],
+   [
+    "citation_author",
+    "Parmar, Niki"
+   ],
+   [
+    "citation_date",
+    "2017/06/12"
+   ],
+   [
+    "citation_online_date",
+    "2023/08/02"
+   ],
+   [
+    "citation_arxiv_id",
+    "1706.03762"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "https://doi.org/10.48550/arXiv.1706.03762"
+  ]
+ },
+ "plos": {
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809",
+  "canonical": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809",
+  "title": "More than 75 percent decline over 27 years in total flying insect biomass in protected areas | PLOS One",
+  "heading": "PLOS One",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_doi",
+    "10.1371/journal.pone.0185809"
+   ],
+   [
+    "citation_author",
+    "Caspar A. Hallmann"
+   ],
+   [
+    "citation_author",
+    "Martin Sorg"
+   ],
+   [
+    "citation_author",
+    "Eelke Jongejans"
+   ],
+   [
+    "citation_title",
+    "More than 75 percent decline over 27 years in total flying insect biomass in protected areas"
+   ],
+   [
+    "citation_journal_title",
+    "PLOS ONE"
+   ],
+   [
+    "citation_journal_abbrev",
+    "PLOS ONE"
+   ],
+   [
+    "citation_date",
+    "Oct 18, 2017"
+   ],
+   [
+    "citation_firstpage",
+    "e0185809"
+   ],
+   [
+    "citation_issue",
+    "10"
+   ],
+   [
+    "citation_volume",
+    "12"
+   ],
+   [
+    "citation_issn",
+    "1932-6203"
+   ],
+   [
+    "citation_publisher",
+    "Public Library of Science"
+   ],
+   [
+    "citation_article_type",
+    "Research Article"
+   ],
+   [
+    "dc.identifier",
+    "10.1371/journal.pone.0185809"
+   ],
+   [
+    "twitter:title",
+    "More than 75 percent decline over 27 years in total flying insect biomass in protected areas"
+   ],
+   [
+    "og:url",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809"
+   ],
+   [
+    "og:title",
+    "More than 75 percent decline over 27 years in total flying insect biomass in protected areas"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "https://doi.org/10.1371/journal.pone.0185809",
+   "https://doi.org/10.1371/journal.pone.0185809.g001",
+   "https://doi.org/10.1371/journal.pone.0185809.t001"
+  ]
+ },
+ "pmlr": {
+  "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+  "canonical": "",
+  "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+  "heading": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_publisher",
+    "PMLR"
+   ],
+   [
+    "citation_title",
+    "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift"
+   ],
+   [
+    "citation_language",
+    "en"
+   ],
+   [
+    "citation_firstpage",
+    "448"
+   ],
+   [
+    "citation_lastpage",
+    "456"
+   ],
+   [
+    "citation_author",
+    "Sergey Ioffe"
+   ],
+   [
+    "citation_author",
+    "Christian Szegedy"
+   ],
+   [
+    "citation_publication_date",
+    "2015/06/01"
+   ],
+   [
+    "citation_inbook_title",
+    "International Conference on Machine Learning"
+   ],
+   [
+    "citation_conference_title",
+    "International Conference on Machine Learning"
+   ],
+   [
+    "citation_conference_sequence_num",
+    "32"
+   ],
+   [
+    "citation_issn",
+    "1938-7228"
+   ],
+   [
+    "twitter:title",
+    "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift"
+   ],
+   [
+    "og:title",
+    "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift"
+   ],
+   [
+    "article:published_time",
+    "2015-06-01T00:00:00+00:00"
+   ],
+   [
+    "og:url",
+    "https://proceedings.mlr.press/v37/ioffe15.html"
+   ],
+   [
+    "og:site_name",
+    "PMLR"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "jmlr": {
+  "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+  "canonical": "",
+  "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+  "heading": "",
+  "lang": "",
+  "metas": [
+   [
+    "citation_title",
+    "Dropout: A Simple Way to Prevent Neural Networks from Overfitting"
+   ],
+   [
+    "citation_author",
+    "Nitish Srivastava"
+   ],
+   [
+    "citation_author",
+    "Geoffrey Hinton"
+   ],
+   [
+    "citation_author",
+    "Alex Krizhevsky"
+   ],
+   [
+    "citation_journal_title",
+    "Journal of Machine Learning Research"
+   ],
+   [
+    "citation_volume",
+    "15"
+   ],
+   [
+    "citation_issue",
+    "56"
+   ],
+   [
+    "citation_firstpage",
+    "1929"
+   ],
+   [
+    "citation_lastpage",
+    "1958"
+   ],
+   [
+    "citation_publication_date",
+    "2014"
+   ],
+   [
+    "citation_public_url",
+    "http://jmlr.org/papers/v15/srivastava14a.html"
+   ],
+   [
+    "citation_issn",
+    "1533-7928"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "neurips": {
+  "url": "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+  "canonical": "",
+  "title": "Attention is All you Need",
+  "heading": "Attention is All you Need",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_title",
+    "Attention is All you Need"
+   ],
+   [
+    "citation_author",
+    "Vaswani, Ashish"
+   ],
+   [
+    "citation_author",
+    "Shazeer, Noam"
+   ],
+   [
+    "citation_author",
+    "Parmar, Niki"
+   ],
+   [
+    "citation_journal_title",
+    "Advances in Neural Information Processing Systems"
+   ],
+   [
+    "citation_volume",
+    "30"
+   ],
+   [
+    "citation_publication_date",
+    "2017"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "acl": {
+  "url": "https://aclanthology.org/N19-1423/",
+  "canonical": "https://aclanthology.org/N19-1423/",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding - ACL Anthology",
+  "heading": "",
+  "lang": "en-us",
+  "metas": [
+   [
+    "citation_title",
+    "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+   ],
+   [
+    "citation_author",
+    "Jacob Devlin"
+   ],
+   [
+    "citation_author",
+    "Ming-Wei Chang"
+   ],
+   [
+    "citation_author",
+    "Kenton Lee"
+   ],
+   [
+    "citation_conference_title",
+    "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)"
+   ],
+   [
+    "citation_publication_date",
+    "2019/6"
+   ],
+   [
+    "citation_firstpage",
+    "4171"
+   ],
+   [
+    "citation_lastpage",
+    "4186"
+   ],
+   [
+    "citation_doi",
+    "10.18653/v1/N19-1423"
+   ],
+   [
+    "og:title",
+    "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+   ],
+   [
+    "og:site_name",
+    "ACL Anthology"
+   ],
+   [
+    "og:url",
+    "https://aclanthology.org/N19-1423/"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "https://doi.org/10.18653/v1/N19-1423"
+  ]
+ },
+ "biorxiv": {
+  "url": "https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3",
+  "canonical": "https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3",
+  "title": "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing | bioRxiv",
+  "heading": "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing",
+  "lang": "en",
+  "metas": [
+   [
+    "dc.format",
+    "text/html"
+   ],
+   [
+    "dc.language",
+    "en"
+   ],
+   [
+    "dc.title",
+    "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing"
+   ],
+   [
+    "dc.identifier",
+    "10.1101/2020.03.22.002386"
+   ],
+   [
+    "dc.date",
+    "2020-03-27"
+   ],
+   [
+    "dc.publisher",
+    "Cold Spring Harbor Laboratory"
+   ],
+   [
+    "dc.rights",
+    "© 2020, Posted by Cold Spring Harbor Laboratory. This pre-print is available under a Creative Commons License (Attribution 4.0 International), CC BY 4.0, as described at http://creativecommons.org/licenses/by/4.0/"
+   ],
+   [
+    "dc.accessrights",
+    "restricted"
+   ],
+   [
+    "dc.contributor",
+    "David E. Gordon"
+   ],
+   [
+    "dc.contributor",
+    "Gwendolyn M. Jang"
+   ],
+   [
+    "dc.contributor",
+    "Mehdi Bouhaddou"
+   ],
+   [
+    "dc.contributor",
+    "Jiewei Xu"
+   ],
+   [
+    "dc.contributor",
+    "Kirsten Obernier"
+   ],
+   [
+    "dc.contributor",
+    "Matthew J. O’Meara"
+   ],
+   [
+    "dc.contributor",
+    "Jeffrey Z. Guo"
+   ],
+   [
+    "dc.contributor",
+    "Danielle L. Swaney"
+   ],
+   [
+    "dc.contributor",
+    "Tia A. Tummino"
+   ],
+   [
+    "dc.contributor",
+    "Ruth Huettenhain"
+   ],
+   [
+    "dc.contributor",
+    "Robyn M. Kaake"
+   ],
+   [
+    "dc.contributor",
+    "Alicia L. Richards"
+   ],
+   [
+    "dc.contributor",
+    "Beril Tutuncuoglu"
+   ],
+   [
+    "dc.contributor",
+    "Helene Foussard"
+   ],
+   [
+    "dc.contributor",
+    "Jyoti Batra"
+   ],
+   [
+    "dc.contributor",
+    "Kelsey Haas"
+   ],
+   [
+    "dc.contributor",
+    "Maya Modak"
+   ],
+   [
+    "dc.contributor",
+    "Minkyu Kim"
+   ],
+   [
+    "dc.contributor",
+    "Paige Haas"
+   ],
+   [
+    "dc.contributor",
+    "Benjamin J. Polacco"
+   ],
+   [
+    "dc.contributor",
+    "Hannes Braberg"
+   ],
+   [
+    "dc.contributor",
+    "Jacqueline M. Fabius"
+   ],
+   [
+    "dc.contributor",
+    "Manon Eckhardt"
+   ],
+   [
+    "dc.contributor",
+    "Margaret Soucheray"
+   ],
+   [
+    "dc.contributor",
+    "Melanie J. Bennett"
+   ],
+   [
+    "dc.contributor",
+    "Merve Cakir"
+   ],
+   [
+    "dc.contributor",
+    "Michael J. McGregor"
+   ],
+   [
+    "dc.contributor",
+    "Qiongyu Li"
+   ],
+   [
+    "dc.contributor",
+    "Zun Zar Chi Naing"
+   ],
+   [
+    "dc.contributor",
+    "Yuan Zhou"
+   ],
+   [
+    "dc.contributor",
+    "Shiming Peng"
+   ],
+   [
+    "dc.contributor",
+    "Ilsa T. Kirby"
+   ],
+   [
+    "dc.contributor",
+    "James E. Melnyk"
+   ],
+   [
+    "dc.contributor",
+    "John S. Chorba"
+   ],
+   [
+    "dc.contributor",
+    "Kevin Lou"
+   ],
+   [
+    "dc.contributor",
+    "Shizhong A. Dai"
+   ],
+   [
+    "dc.contributor",
+    "Wenqi Shen"
+   ],
+   [
+    "dc.contributor",
+    "Ying Shi"
+   ],
+   [
+    "dc.contributor",
+    "Ziyang Zhang"
+   ],
+   [
+    "dc.contributor",
+    "Inigo Barrio-Hernandez"
+   ],
+   [
+    "dc.contributor",
+    "Danish Memon"
+   ],
+   [
+    "dc.contributor",
+    "Claudia Hernandez-Armenta"
+   ],
+   [
+    "dc.contributor",
+    "Christopher J.P. Mathy"
+   ],
+   [
+    "dc.contributor",
+    "Tina Perica"
+   ],
+   [
+    "dc.contributor",
+    "Kala B. Pilla"
+   ],
+   [
+    "dc.contributor",
+    "Sai J. Ganesan"
+   ],
+   [
+    "dc.contributor",
+    "Daniel J. Saltzberg"
+   ],
+   [
+    "dc.contributor",
+    "Rakesh Ramachandran"
+   ],
+   [
+    "dc.contributor",
+    "Xi Liu"
+   ],
+   [
+    "dc.contributor",
+    "Sara B. Rosenthal"
+   ],
+   [
+    "dc.contributor",
+    "Lorenzo Calviello"
+   ],
+   [
+    "dc.contributor",
+    "Srivats Venkataramanan"
+   ],
+   [
+    "dc.contributor",
+    "Jose Liboy-Lugo"
+   ],
+   [
+    "dc.contributor",
+    "Yizhu Lin"
+   ],
+   [
+    "dc.contributor",
+    "Stephanie A. Wankowicz"
+   ],
+   [
+    "dc.contributor",
+    "Markus Bohn"
+   ],
+   [
+    "dc.contributor",
+    "Phillip P. Sharp"
+   ],
+   [
+    "dc.contributor",
+    "Raphael Trenker"
+   ],
+   [
+    "dc.contributor",
+    "Janet M. Young"
+   ],
+   [
+    "dc.contributor",
+    "Devin A. Cavero"
+   ],
+   [
+    "dc.contributor",
+    "Joseph Hiatt"
+   ],
+   [
+    "dc.contributor",
+    "Theodore L. Roth"
+   ],
+   [
+    "dc.contributor",
+    "Ujjwal Rathore"
+   ],
+   [
+    "dc.contributor",
+    "Advait Subramanian"
+   ],
+   [
+    "dc.contributor",
+    "Julia Noack"
+   ],
+   [
+    "dc.contributor",
+    "Mathieu Hubert"
+   ],
+   [
+    "dc.contributor",
+    "Ferdinand Roesch"
+   ],
+   [
+    "dc.contributor",
+    "Thomas Vallet"
+   ],
+   [
+    "dc.contributor",
+    "Björn Meyer"
+   ],
+   [
+    "dc.contributor",
+    "Kris M. White"
+   ],
+   [
+    "dc.contributor",
+    "Lisa Miorin"
+   ],
+   [
+    "dc.contributor",
+    "Oren S. Rosenberg"
+   ],
+   [
+    "dc.contributor",
+    "Kliment A Verba"
+   ],
+   [
+    "dc.contributor",
+    "David Agard"
+   ],
+   [
+    "dc.contributor",
+    "Melanie Ott"
+   ],
+   [
+    "dc.contributor",
+    "Michael Emerman"
+   ],
+   [
+    "dc.contributor",
+    "Davide Ruggero"
+   ],
+   [
+    "dc.contributor",
+    "Adolfo García-Sastre"
+   ],
+   [
+    "dc.contributor",
+    "Natalia Jura"
+   ],
+   [
+    "dc.contributor",
+    "Mark von Zastrow"
+   ],
+   [
+    "dc.contributor",
+    "Jack Taunton"
+   ],
+   [
+    "dc.contributor",
+    "Alan Ashworth"
+   ],
+   [
+    "dc.contributor",
+    "Olivier Schwartz"
+   ],
+   [
+    "dc.contributor",
+    "Marco Vignuzzi"
+   ],
+   [
+    "dc.contributor",
+    "Christophe d’Enfert"
+   ],
+   [
+    "dc.contributor",
+    "Shaeri Mukherjee"
+   ],
+   [
+    "dc.contributor",
+    "Matt Jacobson"
+   ],
+   [
+    "dc.contributor",
+    "Harmit S. Malik"
+   ],
+   [
+    "dc.contributor",
+    "Danica G. Fujimori"
+   ],
+   [
+    "dc.contributor",
+    "Trey Ideker"
+   ],
+   [
+    "dc.contributor",
+    "Charles S. Craik"
+   ],
+   [
+    "dc.contributor",
+    "Stephen Floor"
+   ],
+   [
+    "dc.contributor",
+    "James S. Fraser"
+   ],
+   [
+    "dc.contributor",
+    "John Gross"
+   ],
+   [
+    "dc.contributor",
+    "Andrej Sali"
+   ],
+   [
+    "dc.contributor",
+    "Tanja Kortemme"
+   ],
+   [
+    "dc.contributor",
+    "Pedro Beltrao"
+   ],
+   [
+    "dc.contributor",
+    "Kevan Shokat"
+   ],
+   [
+    "dc.contributor",
+    "Brian K. Shoichet"
+   ],
+   [
+    "dc.contributor",
+    "Nevan J. Krogan"
+   ],
+   [
+    "article:published_time",
+    "2020-03-27"
+   ],
+   [
+    "article:section",
+    "New Results"
+   ],
+   [
+    "citation_title",
+    "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing"
+   ],
+   [
+    "citation_journal_title",
+    "bioRxiv"
+   ],
+   [
+    "citation_publisher",
+    "Cold Spring Harbor Laboratory"
+   ],
+   [
+    "citation_publication_date",
+    "2020/01/01"
+   ],
+   [
+    "citation_mjid",
+    "biorxiv;2020.03.22.002386v3"
+   ],
+   [
+    "citation_id",
+    "2020.03.22.002386v3"
+   ],
+   [
+    "citation_public_url",
+    "https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3"
+   ],
+   [
+    "citation_full_html_url",
+    "https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3.full"
+   ],
+   [
+    "citation_doi",
+    "10.1101/2020.03.22.002386"
+   ],
+   [
+    "citation_num_pages",
+    "45"
+   ],
+   [
+    "citation_article_type",
+    "Article"
+   ],
+   [
+    "citation_section",
+    "New Results"
+   ],
+   [
+    "citation_firstpage",
+    "2020.03.22.002386"
+   ],
+   [
+    "citation_author",
+    "David E. Gordon"
+   ],
+   [
+    "citation_author",
+    "Gwendolyn M. Jang"
+   ],
+   [
+    "citation_author",
+    "Mehdi Bouhaddou"
+   ],
+   [
+    "twitter:title",
+    "A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing"
+   ],
+   [
+    "citation_date",
+    "2020-03-27"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "zenodo": {
+  "url": "https://zenodo.org/records/24692789",
+  "canonical": "https://zenodo.org/records/24692789",
+  "title": "pandas-dev/pandas: Pandas | Zenodo",
+  "heading": "pandas-dev/pandas: Pandas",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_title",
+    "pandas-dev/pandas: Pandas"
+   ],
+   [
+    "citation_author",
+    "The pandas development team"
+   ],
+   [
+    "citation_doi",
+    "10.5281/zenodo.24692789"
+   ],
+   [
+    "og:title",
+    "pandas-dev/pandas: Pandas"
+   ],
+   [
+    "og:url",
+    "https://zenodo.org/records/24692789"
+   ],
+   [
+    "og:site_name",
+    "Zenodo"
+   ],
+   [
+    "twitter:title",
+    "pandas-dev/pandas: Pandas"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"http://schema.org\", \"@type\": \"https://schema.org/SoftwareSourceCode\", \"author\": [{\"@type\": \"Person\", \"familyName\": \"The pandas development team\", \"name\": \"The pandas development team\"}], \"creator\": [{\"@type\": \"Person\", \"familyName\": \"The pandas development team\", \"name\": \"The pandas development team\"}], \"dateModified\": \"2026-11-30T18:03:55.971181+00:00\", \"datePublished\": \"2026-11-30\", \"identifier\": \"https://doi.org/10.5281/zenodo.24692789\", \"name\": \"pandas-dev/pandas: Pandas\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Zenodo\"}}"
+  ],
+  "doiLinks": []
+ },
+ "frontiers": {
+  "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00001/full",
+  "canonical": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00001/full",
+  "title": "Frontiers | Left Amygdala Regulates the Cerebral Reading Network During Fast Emotion Word Processing",
+  "heading": "Left Amygdala Regulates the Cerebral Reading Network During Fast Emotion Word Processing",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_volume",
+    "11"
+   ],
+   [
+    "citation_journal_title",
+    "Frontiers in Psychology"
+   ],
+   [
+    "citation_publisher",
+    "Frontiers"
+   ],
+   [
+    "citation_journal_abbrev",
+    "Front. Psychol."
+   ],
+   [
+    "citation_issn",
+    "1664-1078"
+   ],
+   [
+    "citation_doi",
+    "10.3389/fpsyg.2020.00001"
+   ],
+   [
+    "citation_firstpage",
+    "501505"
+   ],
+   [
+    "citation_language",
+    "English"
+   ],
+   [
+    "citation_title",
+    "Left Amygdala Regulates the Cerebral Reading Network During Fast Emotion Word Processing"
+   ],
+   [
+    "citation_article_type",
+    "Original Research"
+   ],
+   [
+    "citation_fulltext_world_readable",
+    "yes"
+   ],
+   [
+    "citation_online_date",
+    "2020/01/03"
+   ],
+   [
+    "citation_publication_date",
+    "2020/01/23"
+   ],
+   [
+    "citation_author",
+    "Nakamura, Kimihiro "
+   ],
+   [
+    "citation_author",
+    "Inomata, Tomoe "
+   ],
+   [
+    "citation_author",
+    "Uno, Akira "
+   ],
+   [
+    "dc.identifier",
+    "doi:10.3389/fpsyg.2020.00001"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"headline\": \"Left Amygdala Regulates the Cerebral Reading Network During Fast Emotion Word Processing\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kimihiro Nakamura\"}, {\"@type\": \"Person\", \"name\": \"Tomoe Inomata\"}, {\"@type\": \"Person\", \"name\": \"Akira Uno\"}], \"datePublished\": \"2020-01-23\", \"dateModified\": \"2026-12-28\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Frontiers\"}}"
+  ],
+  "doiLinks": [
+   "https://doi.org/10.3389/fpsyg.2020.00001",
+   "https://doi.org/10.3758/s13415-011-0034-1",
+   "https://doi.org/10.1098/rspb.2008.1744"
+  ]
+ },
+ "nber": {
+  "url": "https://www.nber.org/papers/w25018",
+  "canonical": "https://www.nber.org/papers/w25018",
+  "title": "Difference-in-Differences with Variation in Treatment Timing | NBER",
+  "heading": "Difference-in-Differences with Variation in Treatment Timing",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_title",
+    "Difference-in-Differences with Variation in Treatment Timing"
+   ],
+   [
+    "citation_author",
+    "Andrew Goodman-Bacon"
+   ],
+   [
+    "citation_doi",
+    "10.3386/w25018"
+   ],
+   [
+    "citation_publication_date",
+    "2018/09/10"
+   ],
+   [
+    "citation_technical_report_institution",
+    "National Bureau of Economic Research"
+   ],
+   [
+    "citation_technical_report_number",
+    "w25018"
+   ],
+   [
+    "og:site_name",
+    "NBER"
+   ],
+   [
+    "og:url",
+    "https://www.nber.org/papers/w25018"
+   ],
+   [
+    "og:title",
+    "Difference-in-Differences with Variation in Treatment Timing"
+   ],
+   [
+    "dcterms.title",
+    "Difference-in-Differences with Variation in Treatment Timing"
+   ],
+   [
+    "dcterms.creator",
+    "Andrew Goodman-Bacon"
+   ],
+   [
+    "dcterms.date",
+    "2018/09/10"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "http://doi.org/10.1016/j.jeconom.2021.03.014"
+  ]
+ },
+ "github": {
+  "url": "https://github.com/pandas-dev/pandas",
+  "canonical": "",
+  "title": "GitHub - pandas-dev/pandas: Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more · GitHub",
+  "heading": "pandas: A Powerful Python Data Analysis Toolkit",
+  "lang": "en",
+  "metas": [
+   [
+    "twitter:title",
+    "GitHub - pandas-dev/pandas: Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more"
+   ],
+   [
+    "og:site_name",
+    "GitHub"
+   ],
+   [
+    "og:title",
+    "GitHub - pandas-dev/pandas: Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more"
+   ],
+   [
+    "og:url",
+    "https://github.com/pandas-dev/pandas"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "https://doi.org/10.5281/zenodo.3509134"
+  ]
+ },
+ "mdn": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite",
+  "canonical": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite",
+  "title": "<cite> HTML citation element - HTML | MDN",
+  "heading": "<cite> HTML citation element",
+  "lang": "en-US",
+  "metas": [
+   [
+    "og:url",
+    "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite"
+   ],
+   [
+    "og:title",
+    "<cite> HTML citation element - HTML | MDN"
+   ],
+   [
+    "og:site_name",
+    "MDN Web Docs"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "bbc": {
+  "url": "https://www.bbc.com/news/articles/c9w15nggj58o",
+  "canonical": "https://www.bbc.com/news/articles/c9w15nggj58o",
+  "title": "What is climate change? A really simple guide",
+  "heading": "A really simple guide to climate change",
+  "lang": "en-GB",
+  "metas": [
+   [
+    "og:title",
+    "What is climate change? A really simple guide "
+   ],
+   [
+    "og:url",
+    "https://www.bbc.com/news/articles/c9w15nggj58o"
+   ],
+   [
+    "twitter:title",
+    "What is climate change? A really simple guide "
+   ],
+   [
+    "article:modified_time",
+    "2026-11-06T16:40:51.695Z"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"ReportageNewsArticle\", \"publisher\": {\"@type\": \"NewsMediaOrganization\", \"name\": \"BBC News\"}, \"datePublished\": \"2013-09-23T09:42:48.000Z\", \"dateModified\": \"2026-11-06T16:40:51.695Z\", \"headline\": \"What is climate change? A really simple guide \", \"author\": [{\"@type\": \"Person\", \"name\": \"Mark Poynting and Alex Brian\"}]}"
+  ],
+  "doiLinks": []
+ },
+ "who": {
+  "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+  "canonical": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+  "title": "Diabetes",
+  "heading": "Diabetes",
+  "lang": "en",
+  "metas": [
+   [
+    "og:title",
+    "Diabetes"
+   ]
+  ],
+  "jsonld": [
+   "{\"name\": \"Diabetes\", \"author\": {\"@type\": \"Organization\", \"name\": \"World Health Organization: WHO\"}, \"dateModified\": \"2026-11-11T15:25:32.0000000+00:00\", \"@context\": \"http://schema.org\", \"@type\": \"MedicalWebPage\"};",
+   "{\"author\": {\"@type\": \"Organization\", \"name\": \"World Health Organization: WHO\"}, \"headline\": \"Diabetes\", \"datePublished\": \"2026-11-11T15:25:32.0000000+00:00\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"World Health Organization: WHO\"}, \"dateModified\": \"2026-11-11T15:25:32.0000000+00:00\", \"@context\": \"http://schema.org\", \"@type\": \"Article\"};",
+   "{\"@context\": \"http://schema.org\", \"@type\": \"ItemPage\", \"name\": \"Detail\"}"
+  ],
+  "doiLinks": [
+   "https://doi.org/10.1016/j.diabres.2025.112277"
+  ]
+ },
+ "wikipedia": {
+  "url": "https://en.wikipedia.org/wiki/Citation",
+  "canonical": "https://en.wikipedia.org/wiki/Citation",
+  "title": "Citation - Wikipedia",
+  "heading": "Citation",
+  "lang": "en",
+  "metas": [
+   [
+    "og:title",
+    "Citation - Wikipedia"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"name\": \"Citation\", \"author\": {\"@type\": \"Organization\", \"name\": \"Contributors to Wikimedia projects\"}, \"publisher\": {\"@type\": \"Organization\", \"name\": \"Wikimedia Foundation, Inc.\"}, \"datePublished\": \"2002-10-01T18:51:18Z\", \"dateModified\": \"2026-11-28T01:31:00Z\", \"headline\": \"reference to a source\"}"
+  ],
+  "doiLinks": [
+   "https://doi.org/10.1017%2FCBO9781139524827",
+   "https://doi.org/10.1007%2Fs11192-021-03960-9",
+   "https://doi.org/10.1093%2Fije%2Fdyl189"
+  ]
+ },
+ "distill": {
+  "url": "https://distill.pub/2017/momentum/",
+  "canonical": "http://distill.pub/2017/momentum",
+  "title": "Why Momentum Really Works",
+  "heading": "Why Momentum Really Works",
+  "lang": "en",
+  "metas": [
+   [
+    "article:published",
+    "2017-04-04"
+   ],
+   [
+    "article:created",
+    "Tue Apr 04 2017 16:00:00 GMT-0400 (Eastern Daylight Time)"
+   ],
+   [
+    "article:modified",
+    "Wed Jul 11 2018 04:30:17 GMT-0400 (Eastern Daylight Time)"
+   ],
+   [
+    "article:author",
+    "Gabriel Goh"
+   ],
+   [
+    "og:title",
+    "Why Momentum Really Works"
+   ],
+   [
+    "og:url",
+    "http://distill.pub/2017/momentum"
+   ],
+   [
+    "og:site_name",
+    "Distill"
+   ],
+   [
+    "twitter:title",
+    "Why Momentum Really Works"
+   ],
+   [
+    "citation_title",
+    "Why Momentum Really Works"
+   ],
+   [
+    "citation_volume",
+    "2"
+   ],
+   [
+    "citation_issue",
+    "4"
+   ],
+   [
+    "citation_firstpage",
+    "e6"
+   ],
+   [
+    "citation_doi",
+    "10.23915/distill.00006"
+   ],
+   [
+    "citation_journal_title",
+    "Distill"
+   ],
+   [
+    "citation_journal_abbrev",
+    "Distill"
+   ],
+   [
+    "citation_issn",
+    "2476-0757"
+   ],
+   [
+    "citation_fulltext_world_readable",
+    ""
+   ],
+   [
+    "citation_online_date",
+    "2017/04/04"
+   ],
+   [
+    "citation_publication_date",
+    "2017/04/04"
+   ],
+   [
+    "citation_author",
+    "Goh, Gabriel"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [
+   "https://doi.org/10.1016/0041-5553(64)90137-5",
+   "https://doi.org/10.1007/978-3-0348-7224-9_2",
+   "https://doi.org/10.1007/978-1-4419-8853-9"
+  ]
+ },
+ "ieee": {
+  "url": "https://ieeexplore.ieee.org/document/7780459",
+  "canonical": "https://ieeexplore.ieee.org/document/7780459/",
+  "title": "Deep Residual Learning for Image Recognition | IEEE Conference Publication | IEEE Xplore",
+  "heading": "Deep Residual Learning for Image Recognition",
+  "lang": "en-US",
+  "metas": [
+   [
+    "twitter:title",
+    "Deep Residual Learning for Image Recognition"
+   ],
+   [
+    "og:title",
+    "Deep Residual Learning for Image Recognition"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [],
+  "ieee": "{\"authors\":[{\"name\":\"Kaiming He\",\"firstName\":\"Kaiming\",\"lastName\":\"He\"},{\"name\":\"Xiangyu Zhang\",\"firstName\":\"Xiangyu\",\"lastName\":\"Zhang\"},{\"name\":\"Shaoqing Ren\",\"firstName\":\"Shaoqing\",\"lastName\":\"Ren\"},{\"name\":\"Jian Sun\",\"firstName\":\"Jian\",\"lastName\":\"Sun\"}],\"articleNumber\":\"7780459\",\"doi\":\"10.1109/CVPR.2016.90\",\"title\":\"Deep Residual Learning for Image Recognition\",\"publicationTitle\":\"2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)\",\"publicationYear\":\"2016\",\"publicationDate\":\"June 2016\",\"startPage\":\"770\",\"endPage\":\"778\",\"publisher\":\"IEEE\",\"isJournal\":false,\"isConference\":true,\"isBook\":false,\"isChapter\":false,\"isStandard\":false,\"contentType\":\"conferences\"}"
+ },
+ "ieeeJournal": {
+  "url": "https://ieeexplore.ieee.org/document/7485869",
+  "canonical": "https://ieeexplore.ieee.org/document/7485869/",
+  "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | IEEE Journals &amp; Magazine | IEEE Xplore",
+  "heading": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+  "lang": "en-US",
+  "metas": [
+   [
+    "twitter:title",
+    "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks"
+   ],
+   [
+    "og:title",
+    "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": [],
+  "ieee": "{\"authors\":[{\"name\":\"Shaoqing Ren\",\"firstName\":\"Shaoqing\",\"lastName\":\"Ren\"},{\"name\":\"Kaiming He\",\"firstName\":\"Kaiming\",\"lastName\":\"He\"},{\"name\":\"Ross Girshick\",\"firstName\":\"Ross\",\"lastName\":\"Girshick\"},{\"name\":\"Jian Sun\",\"firstName\":\"Jian\",\"lastName\":\"Sun\"}],\"articleNumber\":\"7485869\",\"doi\":\"10.1109/TPAMI.2016.2577031\",\"title\":\"Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks\",\"publicationTitle\":\"IEEE Transactions on Pattern Analysis and Machine Intelligence\",\"publicationYear\":\"2017\",\"publicationDate\":\"01 June 2017\",\"volume\":\"39\",\"issue\":\"6\",\"startPage\":\"1137\",\"endPage\":\"1149\",\"publisher\":\"IEEE\",\"isJournal\":true,\"isConference\":false,\"isBook\":false,\"isChapter\":false,\"isStandard\":false,\"contentType\":\"periodicals\"}"
+ },
+ "heise": {
+  "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+  "canonical": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html",
+  "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt | heise online",
+  "heading": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt\n  ",
+  "lang": "de",
+  "metas": [
+   [
+    "dc.creator",
+    "heise online"
+   ],
+   [
+    "date",
+    "2026-12-28T22:17:00+01:00"
+   ],
+   [
+    "author",
+    "Marie-Claire Koch"
+   ],
+   [
+    "dc.identifier",
+    "https://heise.de/-11572792"
+   ],
+   [
+    "og:site_name",
+    "heise online"
+   ],
+   [
+    "og:title",
+    "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt"
+   ],
+   [
+    "og:type",
+    "website"
+   ],
+   [
+    "og:url",
+    "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html"
+   ],
+   [
+    "twitter:title",
+    "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"NewsArticle\", \"author\": [{\"@id\": \"3152049\", \"@type\": \"Person\", \"name\": \"Marie-Claire Koch\"}], \"dateModified\": \"2026-12-28T22:17:00+01:00\", \"datePublished\": \"2026-12-28T22:17:00+01:00\", \"headline\": \"Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"heise online\"}}"
+  ],
+  "doiLinks": []
+ },
+ "pew": {
+  "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+  "canonical": "https://www.pewresearch.org/internet/fact-sheet/mobile/",
+  "title": "Americans' Use of Mobile Devices in 2026 | Pew Research Center",
+  "heading": "Americans’ Use of Mobile Devices in 2026",
+  "lang": "en-US",
+  "metas": [
+   [
+    "og:type",
+    "article"
+   ],
+   [
+    "og:site_name",
+    "Pew Research Center"
+   ],
+   [
+    "og:title",
+    "Americans’ Use of Mobile Devices in 2026"
+   ],
+   [
+    "og:url",
+    "https://www.pewresearch.org/internet/fact-sheet/mobile/"
+   ],
+   [
+    "article:publisher",
+    "https://www.facebook.com/pewresearch"
+   ],
+   [
+    "article:published_time",
+    "2026-10-19T14:04:03-04:00"
+   ],
+   [
+    "article:modified_time",
+    "2026-10-19T14:04:03-04:00"
+   ],
+   [
+    "article:author",
+    "No Author"
+   ],
+   [
+    "article:section",
+    "Mobile"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "ted": {
+  "url": "https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity",
+  "canonical": "https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity",
+  "title": "Sir Ken Robinson: Do schools kill creativity? | TED Talk",
+  "heading": "Do schools kill creativity?",
+  "lang": "en",
+  "metas": [
+   [
+    "og:url",
+    "https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity"
+   ],
+   [
+    "og:title",
+    "Do schools kill creativity?"
+   ],
+   [
+    "og:type",
+    "video.other"
+   ],
+   [
+    "author",
+    "Sir Ken Robinson"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"VideoObject\", \"@id\": \"https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity#video\", \"name\": \"Do schools kill creativity?\", \"uploadDate\": \"2006-06-27T00:11:00Z\", \"datePublished\": \"2006-06-27T00:11:00Z\", \"publisher\": {\"@type\": \"Organization\", \"@id\": \"https://www.ted.com/#organization\", \"name\": \"TED\"}, \"author\": [{\"@type\": \"Person\", \"@id\": \"https://www.ted.com/speakers/sir_ken_robinson#person\", \"name\": \"Sir Ken Robinson\"}], \"creator\": [{\"@type\": \"Person\", \"@id\": \"https://www.ted.com/speakers/sir_ken_robinson#person\", \"name\": \"Sir Ken Robinson\"}]}"
+  ],
+  "doiLinks": []
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "canonical": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster) - YouTube",
+  "heading": "",
+  "lang": "en",
+  "metas": [
+   [
+    "og:site_name",
+    "YouTube"
+   ],
+   [
+    "og:url",
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   ],
+   [
+    "og:title",
+    "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+   ],
+   [
+    "og:type",
+    "video.other"
+   ],
+   [
+    "twitter:title",
+    "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+   ],
+   [
+    "datepublished",
+    "2009-10-24T23:57:33-07:00"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"VideoObject\", \"@id\": \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\", \"name\": \"Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\", \"uploadDate\": \"2009-10-24T23:57:33-07:00\"}",
+   "{\"@context\": \"https://schema.org\", \"@type\": \"VideoObject\", \"name\": \"Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\", \"uploadDate\": \"2009-10-24T23:57:33-07:00\", \"@id\": \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\", \"author\": \"Rick Astley\"}"
+  ],
+  "doiLinks": [],
+  "channel": "Rick Astley"
+ },
+ "youtubeNext": {
+  "url": "https://www.youtube.com/watch?v=E9de-cmycx8&list=RDE9de-cmycx8&start_radio=1",
+  "canonical": "https://www.youtube.com/watch?v=E9de-cmycx8",
+  "title": "Rick Astley - Together Forever (Official HD Video) - YouTube",
+  "heading": "",
+  "lang": "en",
+  "metas": [
+   [
+    "og:site_name",
+    "YouTube"
+   ],
+   [
+    "og:url",
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   ],
+   [
+    "og:title",
+    "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+   ],
+   [
+    "og:type",
+    "video.other"
+   ],
+   [
+    "twitter:title",
+    "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+   ],
+   [
+    "datepublished",
+    "2009-10-24T23:57:33-07:00"
+   ]
+  ],
+  "jsonld": [
+   "{\"@context\": \"https://schema.org\", \"@type\": \"VideoObject\", \"@id\": \"https://www.youtube.com/watch?v=dQw4w9WgXcQ\", \"name\": \"Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\", \"uploadDate\": \"2009-10-24T23:57:33-07:00\"}",
+   "{\"@context\": \"https://schema.org\", \"@type\": \"VideoObject\", \"name\": \"Rick Astley - Together Forever (Official HD Video)\", \"uploadDate\": \"2019-12-09T09:00:10-08:00\", \"@id\": \"https://www.youtube.com/watch?v=E9de-cmycx8\", \"author\": \"Rick Astley\"}"
+  ],
+  "doiLinks": [],
+  "channel": "Rick Astley"
+ },
+ "worldbank": {
+  "url": "https://www.worldbank.org/ext/en/topic/poverty",
+  "canonical": "https://www.worldbank.org/ext/en/topic/poverty",
+  "title": "Poverty | World Bank Group",
+  "heading": "Poverty",
+  "lang": "en",
+  "metas": [
+   [
+    "og:title",
+    "Poverty | World Bank Group"
+   ],
+   [
+    "og:url",
+    "https://www.worldbank.org/ext/en/topic/poverty"
+   ],
+   [
+    "twitter:title",
+    "Poverty | World Bank Group"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "mdnArticle": {
+  "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article",
+  "canonical": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article",
+  "title": "<article> HTML article contents element - HTML | MDN",
+  "heading": "<article> HTML article contents element",
+  "lang": "en-US",
+  "metas": [
+   [
+    "og:url",
+    "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article"
+   ],
+   [
+    "og:title",
+    "<article> HTML article contents element - HTML | MDN"
+   ],
+   [
+    "og:site_name",
+    "MDN Web Docs"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ },
+ "sep": {
+  "url": "https://plato.stanford.edu/entries/kant/",
+  "canonical": "",
+  "title": "Immanuel Kant (Stanford Encyclopedia of Philosophy)",
+  "heading": "Immanuel Kant",
+  "lang": "en",
+  "metas": [
+   [
+    "citation_title",
+    "Immanuel Kant"
+   ],
+   [
+    "citation_author",
+    "Rohlf, Michael"
+   ],
+   [
+    "citation_publication_date",
+    "2010/05/20"
+   ],
+   [
+    "dc.title",
+    "Immanuel Kant"
+   ],
+   [
+    "dc.creator",
+    "Rohlf, Michael"
+   ],
+   [
+    "dcterms.issued",
+    "2010-05-20"
+   ],
+   [
+    "dcterms.modified",
+    "2024-07-31"
+   ]
+  ],
+  "jsonld": [],
+  "doiLinks": []
+ }
+}

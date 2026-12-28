@@ -1,0 +1,44 @@
+{
+  "name": "copy-citation",
+  "version": "1.0.0",
+  "description": "Copy an accurate citation for the paper, book or page you're reading. BibTeX, RIS, APA, MLA and more.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:unorphanhq/cite",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test test/unit/*.test.js",
+    "test:live": "node --test test/live.test.js",
+    "test:chrome": "node scripts/build.js && node --test test/e2e/chrome.test.js",
+    "test:firefox": "node scripts/build.js && node --test test/e2e/firefox.test.js",
+    "types": "tsc --noEmit",
+    "format": "prettier --write \"{src,scripts,test}/**/*.{ts,js}\" \"*.js\"",
+    "lint": "prettier --check \"{src,scripts,test}/**/*.{ts,js}\" \"*.js\" && eslint . && node scripts/build.js && web-ext lint --source-dir dist/firefox",
+    "package": "node scripts/build.js --zip"
+  },
+  "prettier": {
+    "printWidth": 120
+  },
+  "puppeteer": {
+    "chrome-headless-shell": {
+      "skipDownload": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@retorquere/bibtex-parser": "^16.0.1",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "puppeteer": "^26.3.0",
+    "selenium-webdriver": "^4.55.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "web-ext": "^10.10.0"
+  }
+}

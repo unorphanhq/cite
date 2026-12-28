@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Copy Citation</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div role="tablist" aria-label="Views">
+    <button role="tab" id="tab-page" aria-controls="view-page" aria-selected="true">This page</button>
+    <button role="tab" id="tab-find" aria-controls="view-find" aria-selected="false" tabindex="-1">Look up</button>
+    <button role="tab" id="tab-list" aria-controls="view-list" aria-selected="false" tabindex="-1">List <span id="count"></span></button>
+  </div>
+  <button id="settings" class="quiet">Settings</button>
+</header>
+<main>
+  <section role="tabpanel" id="view-page" aria-labelledby="tab-page"><div id="page-result"></div></section>
+  <section role="tabpanel" id="view-find" aria-labelledby="tab-find" hidden>
+    <form id="find">
+      <label for="query">DOI, arXiv ID, PubMed ID, ISBN, link or title</label>
+      <textarea id="query" rows="2" spellcheck="false"></textarea>
+      <div class="row"><button class="primary">Look up</button><span class="hint">Paste several to add them all to your list.</span></div>
+    </form>
+    <div id="find-result"></div>
+  </section>
+  <section role="tabpanel" id="view-list" aria-labelledby="tab-list" hidden></section>
+</main>
+<div id="status" role="status"></div>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

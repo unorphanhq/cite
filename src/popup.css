@@ -1,0 +1,33 @@
+/* The browser sizes the popup from this width, so it must not depend on the window. */
+body { width: 440px; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 6px 10px 0 6px; border-bottom: 1px solid var(--line); }
+[role=tablist] { display: flex; }
+[role=tab] { white-space: nowrap; border: 0; background: none; border-radius: 0; padding: 8px 10px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+[role=tab][aria-selected=true] { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
+#count:not(:empty) { display: inline-block; min-width: 20px; padding: 0 6px; border-radius: 10px; background: var(--accent-soft); color: var(--ink); font-size: 12px; font-variant-numeric: tabular-nums; }
+main { padding: 14px 16px 16px; }
+#page-result, #find-result, #view-list { display: grid; gap: 12px; }
+#find-result:not(:empty) { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+#find .row { margin-top: 8px; }
+.work h1 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 650; text-wrap: pretty; }
+.work p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.output { max-height: 210px; overflow: auto; }
+.intext { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; }
+.spread { justify-content: space-between; }
+details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+details[open] summary { margin-bottom: 10px; }
+.fields { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.fields .wide { grid-column: 1 / -1; }
+.fields button { margin-top: 6px; padding: 4px 10px; font-size: 13px; }
+.choices, .saved { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.choices button { width: 100%; text-align: left; padding: 8px 10px; }
+/* Browsers stop a popup at 600 pixels. The list and its buttons fit in that together. */
+.saved { max-height: 200px; overflow: auto; }
+#view-list .output { max-height: 160px; }
+.saved li { display: flex; gap: 8px; align-items: start; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.saved li > div { min-width: 0; }
+.choices small, .saved small { display: block; color: var(--muted); font-size: 12px; }
+.loading { color: var(--muted); padding: 18px 0; }
+.empty { color: var(--muted); }
+.empty strong { display: block; color: var(--ink); }
+#status:not(:empty) { position: sticky; bottom: 0; padding: 8px 16px; background: var(--accent-soft); font-size: 13px; }
